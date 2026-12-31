@@ -1,3 +1,18 @@
+> [!CAUTION]
+> # :rotating_light: THIS REPOSITORY HAS MOVED :rotating_light:
+>
+> ## [NewPipe is now on Codeberg](https://codeberg.org/TeamNewPipe/NewPipe)
+>
+> ### https://codeberg.org/TeamNewPipe/NewPipe
+>
+> **This GitHub repository is archived and will no longer receive updates, bug fixes, or new features.**
+>
+> **All issues, pull requests, and contributions should go to the Codeberg repository.**
+>
+> **Please update your bookmarks and remotes.**
+
+---
+
 <p align="center"><a href="https://newpipe.net"><img src="/assets/new_pipe_icon_5.png" width="150" alt="NewPipe website"></a></p> 
 <h2 align="center"><b>NewPipe</b></h2>
 <h4 align="center">A libre lightweight streaming front-end for Android.</h4>
